@@ -1,0 +1,10 @@
+20251001|Refactor Task Manager Code|10/30/2025|Programming|Clean up class structure and comment code properly|false
+20251002|Buy Groceries for Week|10/27/2025|Personal|Purchase eggs, vegetables, milk, and coffee|false
+20251003|Schedule Dentist Appointment|11/04/2025|Health|Book an appointment for regular cleaning|false
+20251004|Submit Physics Lab Report|10/29/2025|School|Upload the finished PDF to Canvas before midnight|false
+20251005|Fix Render Frontend Deploy|10/28/2025|Programming|Resolve CORS issue between frontend and backend|true
+20251006|Clean Laptop Keyboard|10/26/2025|Personal|Use compressed air and microfiber cloth|false
+20251007|Workout: Upper Body|10/27/2025|Health|Focus on chest, shoulders, and triceps|true
+20251008|Plan Group Meeting|10/29/2025|School|Coordinate with teammates for final presentation|false
+20251009|Pay Internet Bill|11/01/2025|Finance|Pay via online portal before due date|false
+20251010|Organize Coding Notes|10/31/2025|Career|Sort notes by topic for interview prep|false
